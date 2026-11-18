@@ -1,12 +1,18 @@
-# Zeleni kotiček
+# ByteFix
 
-Zeleni kotiček je izmišljeno slovensko podjetje, ustanovljeno leta 2024 v Mariboru. Začelo se je kot majhna lokalna trgovina za ljubitelje sobnih rastlin, nato pa ponudbo razširilo z okrasnimi lonci, pripomočki in osebnim svetovanjem.
+ByteFix je izmišljeno slovensko podjetje za servis računalnikov in IT podporo, ustanovljeno leta 2024 v Mariboru. Začelo se je kot majhna servisna delavnica za osebne in prenosne računalnike, nato pa svojo ponudbo razširilo s pomočjo pri programski opremi in podporo manjšim podjetjem.
 
 ## Vizija
-Naša vizija je ustvarjati bolj zelene in prijetne domove ter pisarne. Želimo, da lahko tudi začetniki uspešno skrbijo za rastline, zato poudarjamo razumljive nasvete in odgovoren odnos do narave.
+Naša vizija je ponuditi razumljivo, zanesljivo in dostopno IT podporo. Tehnične težave razložimo v preprostem jeziku, predlagamo smiselne rešitve ter s popravili in nadgradnjami podaljšujemo življenjsko dobo naprav.
 
-## Ponudba in storitve
-Prodajamo sobne rastline, okrasne lonce, substrate in pripomočke za nego. Svetujemo pri izbiri rastlin glede na svetlobo, prostor in izkušnje kupca. Podjetjem pomagamo načrtovati ozelenitev pisarn.
+## Storitve
+- Diagnostika in popravilo osebnih ter prenosnih računalnikov.
+- Nadgradnja pomnilnika, diskov in drugih komponent.
+- Namestitev ter nastavitev operacijskih sistemov in programske opreme.
+- Čiščenje naprav in osnovno vzdrževanje.
+- IT svetovanje ter pomoč posameznikom in manjšim podjetjem.
 
 ## Spletna stran
-Spletna stran bo predstavila zgodbo podjetja, ponudbo, praktične nasvete ter kontakt. Nastaja kot študentski projekt pri predmetu KIDS; podjetje in njegova zgodovina sta izmišljena.
+Predstavitvena stran bo vsebovala razdelke Domov, Storitve, Cenik ter O nas in kontakt. Izdelana bo s HTML in CSS ter prilagojena telefonom in računalnikom. Začetni obseg ne vključuje spletne trgovine, prijave uporabnikov ali rezervacijskega sistema.
+
+Podjetje, njegova zgodovina in ponudba so izmišljeni za študentski projekt pri predmetu KIDS.
